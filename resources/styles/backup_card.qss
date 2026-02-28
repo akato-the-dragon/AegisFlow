@@ -1,0 +1,56 @@
+/* Widgets */
+#main_widget {
+    background-color: #1c1f1f;
+    border-radius: 5px;
+}
+
+/* Labels */
+QLabel {
+    font-family: "Roboto";
+    color: #fffafb;
+}
+
+#name_label {
+    font-family: "Tektur";
+    font-weight: 500;
+    font-size: 14pt;
+}
+
+#description_label {
+    color: #e5e1e2;
+}
+
+#timestamp_label {
+    color: #b3afb0;
+}
+
+#size_label {
+    font-family: "Tektur";
+    font-weight: 500;
+    font-size: 12pt;
+    color: #b3afb0;
+}
+
+/* Buttons */
+IconButton {
+    qproperty-bg_color: #2e3333;
+    qproperty-radius: 5;
+    qproperty-ov_color: #36a393;
+    qproperty-ov_hover_to: 200;
+    qproperty-ov_click_to: 250;
+    qproperty-ov_duration: 100;
+    qproperty-icon_duration: 125;
+}
+
+TextButton {
+    font-family: "Roboto";
+    font-size: 12pt;
+    qproperty-text_color: #fffafb;
+}
+
+#delete_button {
+    qproperty-radius: 3;
+    qproperty-ov_color: #ad2831;
+    qproperty-ov_hover_to: 200;
+    qproperty-ov_click_to: 250;
+}

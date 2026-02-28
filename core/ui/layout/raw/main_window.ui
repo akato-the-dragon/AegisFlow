@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindowlayout</class>
+ <widget class="QMainWindow" name="MainWindowlayout">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <widget class="QWidget" name="main_widget">
+   <layout class="QVBoxLayout" name="main_layout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QStackedWidget" name="stacked_widget">
+      <widget class="QWidget" name="empty_page">
+       <layout class="QVBoxLayout" name="verticalLayout" stretch="0">
+        <item alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+         <widget class="QWidget" name="centered_widget" native="true">
+          <layout class="QVBoxLayout" name="centered_layout">
+           <property name="spacing">
+            <number>30</number>
+           </property>
+           <property name="leftMargin">
+            <number>45</number>
+           </property>
+           <property name="topMargin">
+            <number>45</number>
+           </property>
+           <property name="rightMargin">
+            <number>45</number>
+           </property>
+           <property name="bottomMargin">
+            <number>45</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="tip_label">
+             <property name="text">
+              <string>Открыто пустое окно!</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="TextButton" name="main_button">
+             <property name="text">
+              <string>На главную</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="bottom_widget" native="true">
+      <layout class="QHBoxLayout" name="bottom_layout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <property name="leftMargin">
+        <number>10</number>
+       </property>
+       <property name="topMargin">
+        <number>10</number>
+       </property>
+       <property name="rightMargin">
+        <number>10</number>
+       </property>
+       <property name="bottomMargin">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="update_label">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="text">
+          <string>Доступна новая версия!</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="TextButton" name="skip_button">
+         <property name="text">
+          <string>Пропустить</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="TextButton" name="update_button">
+         <property name="text">
+          <string>Установить</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menu_bar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1000</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="main_menu">
+    <property name="title">
+     <string>Главная</string>
+    </property>
+    <addaction name="main_action"/>
+    <addaction name="separator"/>
+    <addaction name="settings_action"/>
+    <addaction name="separator"/>
+    <addaction name="close_action"/>
+   </widget>
+   <widget class="QMenu" name="help_menu">
+    <property name="title">
+     <string>Справка</string>
+    </property>
+    <addaction name="help_action"/>
+    <addaction name="separator"/>
+    <addaction name="github_action"/>
+   </widget>
+   <widget class="QMenu" name="backup_menu">
+    <property name="title">
+     <string>Резервная копия</string>
+    </property>
+    <addaction name="create_action"/>
+    <addaction name="recover_action"/>
+    <addaction name="separator"/>
+    <addaction name="schedule_action"/>
+    <addaction name="source_action"/>
+   </widget>
+   <addaction name="main_menu"/>
+   <addaction name="backup_menu"/>
+   <addaction name="help_menu"/>
+  </widget>
+  <action name="main_action">
+   <property name="text">
+    <string>Главная</string>
+   </property>
+  </action>
+  <action name="settings_action">
+   <property name="text">
+    <string>Настройки</string>
+   </property>
+  </action>
+  <action name="close_action">
+   <property name="text">
+    <string>Закрыть</string>
+   </property>
+  </action>
+  <action name="help_action">
+   <property name="text">
+    <string>Справка</string>
+   </property>
+  </action>
+  <action name="github_action">
+   <property name="text">
+    <string>Github</string>
+   </property>
+  </action>
+  <action name="create_action">
+   <property name="text">
+    <string>Создать</string>
+   </property>
+  </action>
+  <action name="recover_action">
+   <property name="text">
+    <string>Восстановить</string>
+   </property>
+  </action>
+  <action name="action_18">
+   <property name="text">
+    <string>Настроить</string>
+   </property>
+  </action>
+  <action name="action_20">
+   <property name="text">
+    <string>Сбросить</string>
+   </property>
+  </action>
+  <action name="action_21">
+   <property name="text">
+    <string>Настроить</string>
+   </property>
+  </action>
+  <action name="action_22">
+   <property name="text">
+    <string>Сбросить</string>
+   </property>
+  </action>
+  <action name="source_action">
+   <property name="text">
+    <string>Источник</string>
+   </property>
+  </action>
+  <action name="schedule_action">
+   <property name="text">
+    <string>Расписание</string>
+   </property>
+  </action>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>TextButton</class>
+   <extends>QPushButton</extends>
+   <header>core.ui.object.button.text_button</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

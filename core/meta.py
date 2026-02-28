@@ -1,0 +1,24 @@
+from typing import Final
+
+COMPANY: Final[str] = "AkaDevProductions"
+NAME: Final[str] = "AegisFlow"
+VERSION: Final[str] = "1.0.0"
+AUTHOR: Final[str] = "akato-the-dragon"
+LICENSE: Final[str] = "MIT"
+DEVELOPMENT_BUILD: Final[bool] = False
+
+
+def get_meta() -> dict:
+    return {
+        "company": COMPANY,
+        "name": NAME,
+        "version": VERSION,
+        "full_version": get_full_version(),
+        "author": AUTHOR,
+        "license": LICENSE,
+        "development_build": DEVELOPMENT_BUILD
+    }
+
+
+def get_full_version() -> str:
+    return f"{VERSION}-{0}"

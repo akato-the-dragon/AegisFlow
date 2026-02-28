@@ -1,0 +1,56 @@
+/* Widgets */
+#sidebar_widget, #backup_widget, #journal_widget {
+    background-color: #131515;
+    border-radius: 10px;
+}
+
+#backup_list_widget {
+    background: transparent;
+}
+
+#journal_text_edit {
+    background-color: #0e0f0f;
+    border-radius: 10px;
+    color: #fffafb;
+}
+
+#sidebar_separator_line, #backup_separator_line, #journal_separator_line  {
+    background-color: #fffafb;
+    max-height: 1px;
+    border: none;
+}
+
+/* Labels */
+QLabel {
+    font-family: "Roboto";
+    color: #fffafb;
+}
+
+#backup_title_label, #journal_title_label {
+    font-family: "Tektur";
+    font-weight: 600;
+    font-size: 18pt;
+}
+
+#backup_list_count {
+    font-size: 10pt;
+    color: #b3afb0;
+}
+
+/* Buttons */
+IconButton {
+    qproperty-radius: 5;
+    qproperty-ov_color: #36a393;
+    qproperty-ov_hover_to: 200;
+    qproperty-ov_click_to: 250;
+    qproperty-ov_duration: 100;
+    qproperty-icon_duration: 125;
+}
+
+#clear_button {
+    qproperty-bg_color: #1c1f1f;
+    qproperty-radius: 3;
+    qproperty-ov_color: #ad2831;
+    qproperty-ov_hover_to: 200;
+    qproperty-ov_click_to: 250;
+}

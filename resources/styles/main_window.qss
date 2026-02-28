@@ -1,0 +1,51 @@
+/* Widgets */
+#main_widget {
+    background-color: #20211e;
+}
+
+/* Labels */
+QLabel {
+    font-family: "Roboto";
+    color: #fffafb;
+}
+
+/* Menubar */
+QMenuBar {
+	background-color: #131515;
+	color: #fffafb;
+	border-bottom: 1px solid #090a0a;
+	font-family: "Roboto";
+    font-size: 10pt;
+}
+QMenuBar::item {
+	padding: 5px 15px;
+}
+QMenuBar::item:selected {
+	background-color: #36a393;
+	border-bottom: 1px solid #fffafb;
+}
+
+/* Menu */
+QMenu {
+	padding: 0px;
+	background-color: #1c1f1f;
+	color: #fffafb;
+	font-family: "Roboto";
+	font-size: 10pt;
+}
+QMenu::item {
+	padding: 5px 45px 5px 5px;
+	font-family: "Roboto";
+	font-size: 10pt;
+}
+QMenu::item:selected {	
+	background-color: #252929;
+	border-left: 2px solid #fffafb;
+}
+QMenu::item:disabled {	
+	color: #999697;
+}
+QMenu::separator {
+	height: 1px;
+	background-color: #131515;
+}

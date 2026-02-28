@@ -1,0 +1,22 @@
+#SourcePopupLayout {
+    background-color: #131515;
+    border-radius: 10px;
+}
+
+/* Labels */
+QLabel {
+    font-family: "Roboto";
+    color: #fffafb;
+}
+
+#title_label {
+    font-family: "Tektur";
+    font-weight: 600;
+    font-size: 18pt;
+}
+
+#database_title_label, #script_title_label, #folder_title_label {
+    font-family: "Tektur";
+    font-weight: 500;
+    font-size: 14pt;
+}
